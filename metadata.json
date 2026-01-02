@@ -1,0 +1,8 @@
+{
+  "name": "Little Seeds Digital Ministry",
+  "description": "A safe, bright, and interactive digital space for children to grow spiritually through Bible-based videos, activities, and stories, with clear guidance for parents and partners.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
